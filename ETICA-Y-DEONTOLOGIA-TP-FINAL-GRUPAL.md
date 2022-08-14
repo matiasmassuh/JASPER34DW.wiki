@@ -20,6 +20,7 @@ Cabe aclarar que para elaborar dichas páginas no se había pedido consentimient
 3) Se debe enviar una nota a la empresa, persona o responsable de la base de datos para pedir la baja de sus datos. Si a los 10 dias no responden, se debe realizar inmediatamente la denuncia ante la dependencia policial más cercana al domicilio y ante la Unidad Fiscal Especializada en Delitos y Contravenciones Informáticas del Ministerio Publico Fiscal de la ciudad.
 
 4) Los dueños de los animales deberían informarse sobre que uso le darán a los datos que brindan y firmar un contrato de protección de datos. En caso de que no hayan dado su consentimiento para la publicación de sus datos, su rol de los dueños será de víctima. 
+
 El dueño de la veterinaria incumple con la ley por haber aportado datos sin el debido consentimiento de sus dueños y en el caso del programador y el servidor incumplen la ética profesional violando la ley de protección de datos. 
 
 
