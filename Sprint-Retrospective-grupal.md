@@ -2,7 +2,6 @@ Como cierre del sprint realizamos una evaluación grupal analizando el proceso d
 
 Lo que ha funcionado:
 - La comunicación entre los integrantes gracias a whatsapp.
-- Nos ayudamos en cada momento de la cursada, en las distintas actividades que se nos presentaron.
 - La división eficiente de tareas.
 
 Lo que se podría mejorar:
