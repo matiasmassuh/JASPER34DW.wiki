@@ -15,12 +15,8 @@ Cabe aclarar que para elaborar dichas páginas no se había pedido consentimient
 ## RESPUESTAS:
 1) Si, al no haber solicitado consentimiento a las personas para la publicación de sus datos, ni a la Dirección Nacional de Protección de Datos Personales, se está incumpliendo la Ley de Protección de Datos Personales.
 
-2) Se esta infringiendo la Ley de Protección de Datos Personales (Ley 25326) y  además al proporcionar o revelar información registrada en un archivo o en un banco de datos personales cuyo secreto estuviere obligado a guardar por ley e iInsertar o hacer insertar datos en un archivo de datos personales, se esta incumpliendo la Ley de Delitos Informáticos. (Ley 26.388) 
+2) Se infringe la Ley de Protección de Datos Personales (Ley 25326) y, además, al proporcionar o revelar información registrada en un archivo o en un banco de datos personales, cuyo secreto estuviere obligado a guardar por ley e insertar o hacer insertar datos en un archivo de datos personales, se incumple la Ley de Delitos Informáticos (Ley 26.388).
 
-3) Se debe enviar una nota a la empresa, persona o responsable de la base de datos para pedir la baja de sus datos. Si a los 10 dias no responden, se debe realizar inmediatamente la denuncia ante la dependencia policial más cercana al domicilio y ante la Unidad Fiscal Especializada en Delitos y Contravenciones Informáticas del Ministerio Publico Fiscal de la ciudad.
+3) Se debe enviar una nota a la empresa, persona o responsable de la base de datos para pedir la baja de sus datos. Si a los 10 días no hay respuesta, se debe realizar de inmediato la denuncia ante la dependencia policial más cercana al domicilio y ante la Unidad Fiscal Especializada en Delitos y Contravenciones Informáticas del Ministerio Publico Fiscal de la ciudad.
 
-4) Los dueños de los animales deberían informarse sobre que uso le darán a los datos que brindan y firmar un contrato de protección de datos. En caso de que no hayan dado su consentimiento para la publicación de sus datos, su rol de los dueños será de víctima. 
-
-El dueño de la veterinaria incumple con la ley por haber aportado datos sin el debido consentimiento de sus dueños y en el caso del programador y el servidor incumplen la ética profesional violando la ley de protección de datos. 
-
-
+4) Entendemos que el responsable sería el programador, ya que publicó las fichas completas de las mascotas con los datos de los dueños, sin haber consultado si debía hacerlo así o no. A su vez, junto con el servidor, incumplen la Ética Profesional violando la Ley de Protección de Datos. El dueño de la veterinaria también la incumple por aportar datos sin el debido consentimiento de sus dueños; y en el caso de los dueños de los animales, deberían informarse sobre qué uso le darán a los datos que brindan y firmar un contrato de protección de datos. En caso de que se publiquen sin su consentimiento, su rol es de víctimas.
