@@ -13,7 +13,7 @@ Cabe aclarar que para elaborar dichas páginas no se había pedido consentimient
 4) Fundamente quién o quiénes  serían a tu criterio el/los  responsables de la publicación y de los datos allí contenidos: ¿el dueño de la veterinaria? ¿El programador que hizo la página web?, ¿Los dueños de los animalitos por brindar sus datos a la Veterinaria? ¿el servidor? y ¿Qué responsabilidad le correspondería a cada uno de ellos?.
 
 ## RESPUESTAS:
-1) Si, se incumple la Ley de Protección de Datos Personales (Ley 25.326) falta consentimiento para la difusión de información personal, y difundir esto tipifica el delito ni a la Dir. Nac. de Protección de Datos Personales, el actuar ético de los profesionales se incumple.
+1) Si, se incumple la Ley de Protección de Datos Personales (Ley 25.326) falta consentimiento para la difusión de información personal (difundir esto tipifica el delito); ni a la Dir. Nac. de Protección de Datos Personales, el actuar ético de los profesionales se incumple.
 
 2) Se infringe la Ley de Protección de Datos Personales y, además, al proporcionar o revelar información registrada en un archivo o en un banco de datos personales, cuyo secreto estuviere obligado a guardar por ley, se incumple la Ley de Delitos Informáticos (Ley 26.388).
 
