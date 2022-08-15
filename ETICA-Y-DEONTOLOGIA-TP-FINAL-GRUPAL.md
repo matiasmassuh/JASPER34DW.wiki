@@ -17,6 +17,6 @@ Cabe aclarar que para elaborar dichas páginas no se había pedido consentimient
 
 2) Se infringe la Ley de Protección de Datos Personales y, además, al proporcionar o revelar información registrada en un archivo o en un banco de datos personales, cuyo secreto estuviere obligado a guardar por ley, se incumple la Ley de Delitos Informáticos (Ley 26.388).
 
-3) Se debe enviar una nota a la empresa o responsable de la base de datos y pedir su baja. Si a 10 días no hay respuesta, se debe denunciar en dependencia policial y/o ante la Unidad Fiscal Especializada en Delitos y Contravenciones Informáticas del Ministerio Publico Fiscal de la ciudad. En Arg. La Dirección Nacional de Protección de Datos Personales, dependiente de la Agencia de Acceso a la Información Pública.
+3) Se debe enviar nota a empresa o responsable de la base de datos y pedir su baja. Si a 10 días no hay respuesta, se debe denunciar en dependencia policial y/o ante la Unidad Fiscal Especializada en Delitos y Contravenciones Informáticas del Ministerio Publico Fiscal de la ciudad. En Arg. La Dirección Nacional de Protección de Datos Personales, dependiente de la Agencia de Acceso a la Información Pública.
 
 4) Existe una responsabilidad ética y legal por parte del programador y del responsable del banco de datos por ser profesionales en la materia. El veterinario es responsable por difundir información privada que tenia otro objetivo, la atención de la mascota. Los dueños son las victimas o damnificados por el hecho.
